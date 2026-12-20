@@ -8,6 +8,16 @@ on:
        - '.github/workflows/**'
        - '!docs/**'
 jobs:
+
+  TestOIDCAWS:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::064122818521:role/Prashanth2026-12-20-GitHubOIDCTestRole
+          aws-region: us-east-1
+      - run: aws sts get-caller-identity
+  
   prashanthsfirstjob:
     runs-on: ubuntu-latest
     outputs:
