@@ -1,4 +1,8 @@
 name: Prashanth'sFirstWorkFlow
+permissions:
+  id-token: write
+  contents: read
+
 #on: workflow_dispatch
 #on: push  ###Single Line Push etc....
 on: 
